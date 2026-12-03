@@ -35,7 +35,7 @@ async function runWorkflow({discussions = [], pullRequests = [], eventName = 'sc
       REPO: 'app-intent-types',
       RFC_CATEGORY_SLUG: 'rfc',
       SLA_BUSINESS_DAYS: '5',
-      MAINTAINER_LOGINS: 'adambarrus,vividviolet,Fionoble',
+      MAINTAINER_LOGINS: 'tjfields8,olavoasantos,vividviolet,Fionoble',
     }},
     Date: class extends Date {
       constructor(...args) {
@@ -110,7 +110,7 @@ for (const eventName of ['schedule', 'workflow_dispatch']) {
       eventName,
       discussions: [discussion({closed: true}), discussion({isAnswered: true})],
       pullRequests: [basePr, {...basePr, number: 8, reviews: {nodes: [
-        {state: 'APPROVED', author: {login: 'adambarrus'}},
+        {state: 'APPROVED', author: {login: 'OlavoASantos'}},
       ]}}],
     });
     assert.equal(messages.length, 1);
