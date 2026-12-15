@@ -127,6 +127,7 @@ Four things to notice:
 
 - **[`application/product-fee`](./application-product-fee.md)** — fees attached to a specific product, such as bottle deposits or eco fees. A fee configuration applies to carts by your app's own conditions; it isn't a product's fee setup.
 - **[`application/checkout-rule`](./application-checkout-rule.md)** — app-owned rules that hide, rename, or reorder checkout options. A checkout rule changes what the buyer can choose; a fee configuration changes what the buyer pays.
+- **[`application/gift-option`](./application-gift-option.md)** — gift wrap, gift messages, and greeting cards that customers add to an order, free or paid. A priced option that a customer adds for a gift is a gift option, not a fee configuration.
 - **[`shopify/product`](./shopify-product.md)** — imports Shopify products. A product GID can describe what a fee applies to, but it doesn't identify the fee configuration.
 
 ## Discussion history

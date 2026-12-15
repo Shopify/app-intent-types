@@ -112,6 +112,7 @@ A gift referenced in your own fields can use its `gid://shopify/ProductVariant/{
 
 - **[`application/campaign`](./application-campaign.md)** — coordinated marketing sends across channels. A campaign can announce a promotion, but it isn't the cart reward.
 - **[`application/loyalty-program`](./application-loyalty-program.md)** — rewards earned over time by customers. A cart promotion rewards a qualifying cart, on that order.
+- **[`application/gift-option`](./application-gift-option.md)** — gift wrap, gift messages, and greeting cards that customers can add to any order. Free gift wrap that a qualifying cart earns is a cart promotion; the wrap that customers choose for themselves is a gift option.
 - **[`shopify/ProductBundle`](./shopify-productbundle.md)** — a product-backed bundle sold as one unit. A cart promotion adds a benefit to a cart that qualifies; it doesn't define a bundle.
 
 ## Discussion history
