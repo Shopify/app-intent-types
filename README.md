@@ -70,6 +70,7 @@ Use `shopify/*` intents when your app operates on Shopify-owned resources. Suppo
 
 | Type | Description | Actions | Schema reference |
 |---|---|---|---|
+| [`shopify/Article`](./types/shopify-article.md) | Shopify blog articles | `create`, `edit` | [baseline](https://extensions.shopifycdn.com/shopifycloud/schemas/v1/shopify/article.json), [Article GID](https://extensions.shopifycdn.com/shopifycloud/schemas/v1/shopify/article/gid.json) |
 | [`shopify/content-localization`](./types/shopify-content-localization.md) | Localize Shopify store content | `edit` | [baseline](https://extensions.shopifycdn.com/shopifycloud/schemas/v1/shopify/content-localization.json), [Shop GID](https://extensions.shopifycdn.com/shopifycloud/schemas/v1/shopify/shop/gid.json) |
 | [`shopify/customer`](./types/shopify-customer.md) | Shopify customers | `import`, `import+bulk` | [schema](https://extensions.shopifycdn.com/shopifycloud/schemas/v1/shopify/customer/gid.json) |
 | [`shopify/InventoryTransfer`](./types/shopify-inventorytransfer.md) | Shopify inventory transfers between locations | `create`, `edit` | [schema](https://extensions.shopifycdn.com/shopifycloud/schemas/v1/shopify/inventorytransfer/gid.json) |
